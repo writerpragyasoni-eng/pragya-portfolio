@@ -99,7 +99,7 @@ export default function Contact() {
           <div className="card" style={{ padding: 0, overflow: 'hidden', height: 200 }}>
             <iframe
               title="Pragya Soni Location Map"
-              src="https://maps.google.com/maps?width=600&height=400&hl=en&q=Ambala%2C%20Haryana&t=m&z=11&ie=UTF8&iwloc=B&output=embed"
+              src="https://maps.google.com/maps?width=600&height=400&hl=en&q=Mohali%2C%20Punjab&t=m&z=11&ie=UTF8&iwloc=B&output=embed"
               style={{ width: '100%', height: '100%', border: 0, filter: 'grayscale(100%) invert(90%) contrast(120%)' }}
               loading="lazy"
             />

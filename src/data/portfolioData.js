@@ -8,7 +8,7 @@ export const personalInfo = {
   ],
   email: "writerpragyasoni@gmail.com",
   phone: "+91 9306776070",
-  location: "Ambala, Punjab, India",
+  location: "Mohali, Punjab, India",
   birthday: "March 13, 2000",
   status: "Open for Opportunities",
   avatar: "/assets/images/Mine.jpg",
