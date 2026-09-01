@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { User, Briefcase, FolderGit2, BookOpen, Award, Mail, Globe, Instagram, Youtube } from 'lucide-react';
+import { User, Briefcase, FolderGit2, BookOpen, Award, Mail, Globe } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
 const navItems = [
@@ -69,10 +69,17 @@ export default function Sidebar({ isOpen, onClose }) {
               <Globe size={18} />
             </a>
             <a href={personalInfo.socials.instagram} target="_blank" rel="noreferrer" title="Instagram — @wellnessextract" aria-label="Instagram — @wellnessextract">
-              <Instagram size={18} />
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
             </a>
             <a href={personalInfo.socials.youtube} target="_blank" rel="noreferrer" title="YouTube — @wellnessextract" aria-label="YouTube — @wellnessextract">
-              <Youtube size={18} />
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8Z" />
+                <path d="m10 15 5-3-5-3Z" fill="currentColor" stroke="none" />
+              </svg>
             </a>
             <a href={personalInfo.socials.email} title="Email">
               <Mail size={18} />
