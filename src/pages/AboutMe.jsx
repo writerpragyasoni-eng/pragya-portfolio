@@ -7,10 +7,9 @@ export default function AboutMe() {
     <section className="section">
       {/* Hero Intro */}
       <div style={{ marginBottom: 48, animation: 'fadeUp 0.6s ease both' }}>
-        <div className="section-label">Hello & Welcome —</div>
+        <div className="section-label">Hello</div>
         <h1 className="section-title">
-          I'm {personalInfo.name.split(' ')[0]}{' '}
-          <span className="highlight">{personalInfo.name.split(' ')[1]}</span>
+          I’m <span className="highlight">Pragya</span>
         </h1>
         <p style={{ fontSize: '1.15rem', color: 'var(--accent-light)', fontWeight: 600, marginBottom: 16 }}>
           {personalInfo.title}
@@ -21,7 +20,7 @@ export default function AboutMe() {
 
         <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
           <Link to="/portfolio" className="btn btn-primary">
-            Explore Portfolio <ArrowRight size={16} />
+            Explore My Work <ArrowRight size={16} />
           </Link>
           <Link to="/contact" className="btn btn-outline">
             Get In Touch
@@ -56,7 +55,7 @@ export default function AboutMe() {
           <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', fontWeight: 700 }}>About Me & Strategy</h3>
         </div>
         {personalInfo.bio.map((para, index) => (
-          <p key={index} style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: index === 0 ? 16 : 0, fontSize: '0.96rem' }}>
+          <p key={index} style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: index < personalInfo.bio.length - 1 ? 16 : 0, fontSize: '0.96rem' }}>
             {para}
           </p>
         ))}
@@ -93,7 +92,7 @@ export default function AboutMe() {
       <div style={{ marginBottom: 48 }}>
         <div className="section-label" style={{ marginBottom: 16 }}>Trust & Collaborations</div>
         <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', fontWeight: 700, marginBottom: 20 }}>
-          Brands & Clients I've Worked With
+          Selected Brands & Collaborations
         </h3>
         <div style={{
           display: 'grid',
@@ -105,7 +104,7 @@ export default function AboutMe() {
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
-              justify: 'center',
+              justifyContent: 'center',
               padding: 16,
               textAlign: 'center'
             }}>
@@ -116,8 +115,9 @@ export default function AboutMe() {
                   width: 50,
                   height: 50,
                   borderRadius: 10,
-                  objectFit: 'cover',
+                  objectFit: 'contain',
                   marginBottom: 8,
+                  background: '#fff',
                   border: '1px solid var(--border)'
                 }}
               />
@@ -129,9 +129,9 @@ export default function AboutMe() {
 
       {/* Endorsements / Testimonials */}
       <div>
-        <div className="section-label" style={{ marginBottom: 16 }}>Testimonials</div>
+        <div className="section-label" style={{ marginBottom: 16 }}>What Others Say</div>
         <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', fontWeight: 700, marginBottom: 20 }}>
-          What Colleagues & Clients Say
+          Trusted by People I’ve Worked With
         </h3>
         <div className="grid-2" style={{ gap: 20 }}>
           {testimonials.map((item) => (

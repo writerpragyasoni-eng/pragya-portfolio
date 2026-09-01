@@ -3,10 +3,10 @@ import { ExternalLink } from 'lucide-react';
 import { portfolioItems, portfolioCategories } from '../data/portfolioData';
 
 const categoryStyles = {
-  Webfolio: { color: '#ffc436', background: 'rgba(255, 196, 54, 0.12)', border: 'rgba(255, 196, 54, 0.3)' },
-  'Youtube Scripts': { color: '#ff8f3d', background: 'rgba(255, 143, 61, 0.12)', border: 'rgba(255, 143, 61, 0.3)' },
-  'Top Socials': { color: '#e8a849', background: 'rgba(232, 168, 73, 0.12)', border: 'rgba(232, 168, 73, 0.3)' },
-  Projects: { color: '#d9b77a', background: 'rgba(217, 183, 122, 0.12)', border: 'rgba(217, 183, 122, 0.3)' },
+  'Brand & Web': { color: '#ffc436', background: 'rgba(255, 196, 54, 0.12)', border: 'rgba(255, 196, 54, 0.3)' },
+  'Video & Scripts': { color: '#ff8f3d', background: 'rgba(255, 143, 61, 0.12)', border: 'rgba(255, 143, 61, 0.3)' },
+  'Social Media': { color: '#e8a849', background: 'rgba(232, 168, 73, 0.12)', border: 'rgba(232, 168, 73, 0.3)' },
+  'Campaigns & Projects': { color: '#d9b77a', background: 'rgba(217, 183, 122, 0.12)', border: 'rgba(217, 183, 122, 0.3)' },
 };
 
 function interleavePortfolio(items) {
@@ -34,12 +34,12 @@ export default function Portfolio() {
 
   return (
     <section className="section">
-      <div className="section-label">Showcase —</div>
+      <div className="section-label">Selected Work</div>
       <h1 className="section-title">
-        Featured <span className="highlight">Portfolio</span>
+        <span className="highlight">Portfolio</span>
       </h1>
       <p className="section-subtitle">
-        Explore a curated selection of live brand websites, top viral social pins, YouTube video scripts, and long-form client projects.
+        A selection of content and creative work across websites, social media, video, and digital campaigns for brands across wellness, hospitality, technology, consumer, and lifestyle sectors.
       </p>
 
       {/* Filter Tabs */}
@@ -101,18 +101,20 @@ export default function Portfolio() {
             </div>
 
             <div style={{ padding: '16px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
-                <span
-                  className="tag"
-                  style={{
-                    color: categoryStyle.color,
-                    background: categoryStyle.background,
-                    borderColor: categoryStyle.border,
-                  }}
-                >
-                  {item.category}
-                </span>
-              </div>
+              {activeCategory === 'All' && (
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
+                  <span
+                    className="tag"
+                    style={{
+                      color: categoryStyle.color,
+                      background: categoryStyle.background,
+                      borderColor: categoryStyle.border,
+                    }}
+                  >
+                    {item.category}
+                  </span>
+                </div>
+              )}
 
               <h4 style={{
                 fontSize: '0.94rem',

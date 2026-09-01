@@ -1,23 +1,20 @@
-import { Briefcase, GraduationCap, Wrench, CheckCircle2 } from 'lucide-react';
-import { experience, education, skills } from '../data/portfolioData';
+import { Briefcase, GraduationCap, Wrench, CheckCircle2, Settings2 } from 'lucide-react';
+import { experience, education, skills, tools } from '../data/portfolioData';
 
 export default function Experience() {
   return (
     <section className="section">
-      <div className="section-label">Background —</div>
+      <div className="section-label">Experience</div>
       <h1 className="section-title">
-        Experience & <span className="highlight">Skills</span>
+        Professional <span className="highlight">Journey</span>
       </h1>
-      <p className="section-subtitle">
-        5+ years of dedicated experience leading content strategies, scaling digital brands, and continuous learning.
-      </p>
 
       {/* Work Experience Section */}
       <div style={{ marginBottom: 56 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 }}>
           <Briefcase style={{ color: 'var(--accent)' }} size={24} />
           <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700 }}>
-            Professional Work Experience
+            Work Experience
           </h2>
         </div>
 
@@ -76,7 +73,7 @@ export default function Experience() {
       </div>
 
       {/* Skills Matrix Tag Cloud */}
-      <div>
+      <div style={{ marginBottom: 56 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
           <Wrench style={{ color: 'var(--accent)' }} size={24} />
           <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700 }}>
@@ -102,9 +99,35 @@ export default function Experience() {
               }}
             >
               <span>{skill.name}</span>
-              <span style={{ fontSize: '0.68rem', color: 'var(--accent-light)', background: 'var(--accent-muted)', padding: '2px 6px', borderRadius: 10 }}>
-                {skill.level}
-              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Tools */}
+      <div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
+          <Settings2 style={{ color: 'var(--accent)' }} size={24} />
+          <h2 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 700 }}>
+            Tools
+          </h2>
+        </div>
+
+        <div className="glass-card" style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+          {tools.map((tool) => (
+            <div
+              key={tool}
+              style={{
+                padding: '8px 16px',
+                borderRadius: 100,
+                background: 'var(--card)',
+                border: '1px solid var(--border)',
+                fontSize: '0.85rem',
+                fontWeight: 600,
+                color: 'var(--text)'
+              }}
+            >
+              {tool}
             </div>
           ))}
         </div>

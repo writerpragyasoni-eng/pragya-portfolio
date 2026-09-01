@@ -1,10 +1,11 @@
 export const personalInfo = {
   name: "Pragya Soni",
-  title: "Senior Content Writer & Strategist",
-  tagline: "Crafting data-backed stories, SEO-driven content, and multi-channel strategies that engage audiences and convert.",
+  title: "Brand Content & Social Strategist",
+  tagline: "I build brand content and social strategies from planning to execution across websites, social platforms, campaigns, product communication, and creative production.",
   bio: [
-    "I’m a Content Writer & Digital Strategist with 5+ years of experience helping brands boost visibility, engagement, and conversions through powerful content. From SEO-driven blogs and high-performing email campaigns to social media strategies and Pinterest growth, I specialize in crafting content that works across platforms.",
-    "What sets me apart is my ability to blend storytelling with data. I don’t just write, I strategize. Every piece of content I create is backed by research, SEO, and audience insights to ensure it speaks to readers while meeting business goals. Currently, I’m open to content writing and digital strategy roles where I can help brands tell stories that convert."
+    "I’m a Brand Content & Social Strategist with 5+ years of experience across content, social media, SEO, websites, product communication, and digital campaigns.",
+    "My work spans the full content process, from research, planning, and messaging to writing, creative coordination, publishing, and performance review. I’ve worked across websites, social platforms, blogs, product pages, packaging, scripts, influencer collaborations, and campaign content.",
+    "I work closely with designers, video editors, marketers, and other teams to turn ideas into consistent brand communication across channels. My approach combines audience understanding, platform context, clear messaging, and practical execution to help brands communicate more effectively."
   ],
   email: "writerpragyasoni@gmail.com",
   phone: "+91 9306776070",
@@ -23,40 +24,40 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { label: "Years Experience", value: "5+" },
-  { label: "Brands Strategized", value: "20+" },
-  { label: "Published Articles", value: "100+" },
-  { label: "Client Satisfaction", value: "100%" }
+  { label: "Years in Content & Strategy", value: "5+" },
+  { label: "Brands & Businesses Worked With", value: "20+" },
+  { label: "Platforms Managed", value: "5+" },
+  { label: "Published Content Pieces", value: "100+" }
 ];
 
 export const services = [
   {
-    id: "content-strategy",
-    title: "Content Strategy & Planning",
+    id: "brand-content",
+    title: "Brand Content Strategy",
     icon: "Target",
     color: "#f0a500",
-    description: "Strategizing high-converting content roadmaps tailored to target audiences, aligning content with core marketing and business growth goals."
-  },
-  {
-    id: "copywriting",
-    title: "Copywriting",
-    icon: "PenTool",
-    color: "#e8a849",
-    description: "Crafting persuasive, high-impact copy for email drip campaigns, social media ads, landing pages, and marketing collateral."
-  },
-  {
-    id: "seo-blogs",
-    title: "SEO Blogs & Articles",
-    icon: "Search",
-    color: "#ffb703",
-    description: "Writing research-backed, search-engine-optimized website content, long-form articles, and blogs engineered to rank #1 on Google."
+    description: "Building content direction around audience needs, brand positioning, product priorities, and business goals."
   },
   {
     id: "social-media",
     title: "Social Media Strategy",
     icon: "Share2",
+    color: "#e8a849",
+    description: "Planning and managing content across social platforms from idea development to publishing and ongoing optimisation."
+  },
+  {
+    id: "campaigns-creative",
+    title: "Campaigns & Creative Direction",
+    icon: "PenTool",
+    color: "#ffb703",
+    description: "Turning campaign ideas into coordinated content across formats while working closely with designers, video editors, and creators."
+  },
+  {
+    id: "seo-performance",
+    title: "SEO & Content Performance",
+    icon: "Search",
     color: "#fb8500",
-    description: "Driving massive brand growth—especially on Pinterest and visual platforms—using compelling captions, infographics, and viral strategies."
+    description: "Using search data, audience intent, and performance insights to improve content visibility and effectiveness."
   }
 ];
 
@@ -69,7 +70,12 @@ export const clients = [
   { name: "Yumeya Furniture", logo: "assets/images/Furniture.jpg" },
   { name: "Yaan Wellness Retreat", logo: "assets/images/yaan_wellness_retreat_logo.jpg" },
   { name: "IFW Techno Creations", logo: "assets/images/ifw_techno_creations_logo.jpg" },
-  { name: "Bharti AXA", logo: "assets/images/bhart.jpg" }
+  { name: "Bharti AXA", logo: "assets/images/bhart.jpg" },
+  { name: "Analytics Steps", logo: "assets/images/analytics-steps-logo.jpg" },
+  { name: "The Gifts Connect", logo: "assets/images/the-gifts-connect-logo.jpg" },
+  { name: "Arun Wear", logo: "assets/images/arun-wear-logo.jpg" },
+  { name: "My365Apps", logo: "assets/images/my365apps-logo.jpg" },
+  { name: "AmorServ", logo: "assets/images/amorserv-logo.jpg" }
 ];
 
 export const experience = [
@@ -80,10 +86,10 @@ export const experience = [
     location: "Haryana, India",
     type: "Full-time",
     points: [
-      "Shaping the digital presence of a global wellness brand through SEO-driven, impactful content.",
-      "Leading Quora & Pinterest marketing campaigns to enhance brand visibility and organic engagement.",
-      "Developing high-performing email campaigns that nurture leads and boost customer retention.",
-      "Collaborating with cross-functional marketing teams to deliver multi-channel content strategies."
+      "Leading end-to-end content and social planning across Instagram, Facebook, LinkedIn, X, Pinterest, and digital channels.",
+      "Creating SEO blogs, website copy, product pages, labels, packaging content, scripts, and campaign communication.",
+      "Coordinating with designers, video editors, and influencers on creative direction, content production, and campaign execution.",
+      "Managing and optimizing content using Shopify, WordPress, Search Console, Google Analytics, SEMrush, and platform insights."
     ]
   },
   {
@@ -93,21 +99,23 @@ export const experience = [
     location: "Panchkula, Haryana",
     type: "Full-time",
     points: [
-      "Designed content strategies tailored for a US-based audience, driving substantial brand engagement.",
-      "Produced SEO-optimized blogs, website copy, video scripts, and high-converting social campaigns.",
-      "Balanced creative storytelling with data-driven audience insights to achieve measurable ROI."
+      "Developed content and SEO strategies for Indian and international clients across diverse industries and audiences.",
+      "Created blogs, website copy, landing pages, video scripts, social content, and other digital marketing assets.",
+      "Used keyword research, search intent, and audience insights to improve content relevance and organic visibility.",
+      "Collaborated with designers, marketers, and developers to deliver consistent multi-channel content and campaigns."
     ]
   },
   {
     company: "IFW Techno Creations Pvt. Ltd.",
     role: "Lead Content Writer",
     period: "May 2022 – Apr 2023",
-    location: "Udaipur, India",
+    location: "Udaipur, Rajasthan",
     type: "Full-time",
     points: [
-      "Led content strategy and execution for clients across academia, tourism, IT, healthcare, and hospitality.",
-      "Delivered long-form articles, engaging blogs, visual infographics, and sales marketing collateral.",
-      "Optimized landing pages and ad copy, significantly boosting lead generation and conversion rates."
+      "Led content planning and execution for clients across hospitality, healthcare, education, tourism, technology, and lifestyle.",
+      "Created website copy, blogs, social media content, campaigns, promotional assets, and long-form editorial content.",
+      "Translated client goals and audience requirements into clear content directions across multiple digital channels.",
+      "Managed content quality and collaborated with creative and marketing teams from ideation through final delivery."
     ]
   },
   {
@@ -117,8 +125,10 @@ export const experience = [
     location: "Greater Delhi Area",
     type: "Internship",
     points: [
-      "Authored in-depth technical articles focused on blockchain, AI, cryptocurrency, and emerging technologies.",
-      "Simplified complex technical concepts into clear, engaging, research-backed narratives."
+      "Researched and wrote technical articles covering AI, blockchain, cryptocurrency, data analytics, and emerging technologies.",
+      "Simplified complex technical subjects into clear, structured, and reader-friendly long-form content.",
+      "Applied keyword research, search intent, on-page SEO, and content structuring to support organic visibility.",
+      "Built a strong foundation in research-led writing, technical communication, SEO, and editorial content development."
     ]
   }
 ];
@@ -128,18 +138,18 @@ export const education = [
     institution: "Maharishi Markandeshwar University",
     degree: "Bachelor's in Pharmacy",
     period: "2018 – 2022",
-    location: "Sadopur, Punjab",
+    location: "Sadopur, Haryana",
     grade: "Grade A"
   },
   {
     institution: "Jawahar Navodaya Vidyalaya (JNV)",
     degree: "High School Diploma, Computer Science",
     period: "2013 – 2017",
-    location: "Ambala, Punjab",
+    location: "Panchkula, Haryana",
     grade: "Grade A"
   },
   {
-    institution: "IIDE — Indian Institute of Digital Education",
+    institution: "IIDE, Indian Institute of Digital Education",
     degree: "Digital Marketing Fundamentals",
     period: "2022",
     location: "Delhi, India",
@@ -148,210 +158,236 @@ export const education = [
 ];
 
 export const skills = [
-  { name: "Content Strategy", level: "Expert", category: "Core" },
-  { name: "SEO Writing", level: "Expert", category: "Core" },
-  { name: "Copywriting", level: "Expert", category: "Core" },
-  { name: "Keyword Research", level: "Advanced", category: "SEO" },
-  { name: "Pinterest Growth Strategy", level: "Expert", category: "Social" },
-  { name: "Email Marketing & Drip Campaigns", level: "Advanced", category: "Marketing" },
-  { name: "Landing Page Copywriting", level: "Expert", category: "Copywriting" },
-  { name: "Quora & Community Marketing", level: "Advanced", category: "Social" },
-  { name: "Proofreading & Editorial Control", level: "Expert", category: "Core" },
-  { name: "Google Analytics & Search Console", level: "Intermediate", category: "Analytics" },
-  { name: "Canva & Visual Design", level: "Intermediate", category: "Design" }
+  { name: "Content Strategy" },
+  { name: "Social Media Strategy" },
+  { name: "Brand Messaging" },
+  { name: "Campaign Planning" },
+  { name: "Copywriting" },
+  { name: "SEO & Search Intent" },
+  { name: "Content Calendar Planning" },
+  { name: "Scriptwriting" },
+  { name: "Creative Direction" },
+  { name: "Influencer Marketing" },
+  { name: "Website & Product Content" },
+  { name: "Packaging & Label Copy" }
 ];
 
-export const portfolioCategories = ["All", "Webfolio", "Youtube Scripts", "Top Socials", "Projects"];
+export const tools = [
+  "Google Analytics",
+  "Google Search Console",
+  "SEMrush",
+  "Shopify",
+  "WordPress",
+  "Canva",
+  "Meta Business Suite",
+  "Google Workspace",
+  "Microsoft Office",
+  "AI Content Creation"
+];
+
+export const portfolioCategories = ["All", "Brand & Web", "Video & Scripts", "Social Media", "Campaigns & Projects"];
 
 export const portfolioItems = [
   {
-    title: "Manmatha",
-    category: "Webfolio",
-    image: "assets/images/Manmath.jpg",
-    link: "https://manmatha.in/"
-  },
-  {
     title: "Wellness Extract",
-    category: "Webfolio",
+    category: "Brand & Web",
     image: "assets/images/Wellness_website.jpg",
     link: "https://wellnessextract.com/"
   },
   {
+    title: "My365Apps",
+    category: "Brand & Web",
+    image: "assets/images/my365apps-logo.jpg",
+    link: "https://my365apps.weebly.com/"
+  },
+  {
+    title: "Analytics Steps",
+    category: "Brand & Web",
+    image: "assets/images/analytics-steps-logo.jpg",
+    link: "https://www.analyticssteps.com/"
+  },
+  {
+    title: "IFW ERP",
+    category: "Brand & Web",
+    image: "assets/images/ifw_techno_creations_logo.jpg",
+    link: "https://www.ifwerp.com/"
+  },
+  {
+    title: "Manmatha",
+    category: "Brand & Web",
+    image: "assets/images/Manmath.jpg",
+    link: "https://manmatha.in/"
+  },
+  {
     title: "Somfood",
-    category: "Webfolio",
+    category: "Brand & Web",
     image: "assets/images/Somfood.jpg",
     link: "https://somfood.in/"
   },
   {
     title: "Ramada Encore",
-    category: "Webfolio",
+    category: "Brand & Web",
     image: "assets/images/Ramada.jpg",
     link: "https://ramadaencoreindore.com/"
   },
   {
     title: "Yumeya Furniture",
-    category: "Webfolio",
+    category: "Brand & Web",
     image: "assets/images/Yumeya.jpg",
     link: "https://www.yumeyafurniture.com/"
   },
   {
-    title: "Tuscanypro",
-    category: "Webfolio",
-    image: "assets/images/Tucany.jpg",
-    link: "https://tuscanypro.com/"
-  },
-  {
-    title: "The Crew Rajasthan",
-    category: "Webfolio",
-    image: "assets/images/Rajisthan.jpg",
-    link: "https://thecrewrajasthan.com/"
-  },
-  {
     title: "IFW Venuezz",
-    category: "Webfolio",
+    category: "Brand & Web",
     image: "assets/images/IFW.jpg",
     link: "https://www.ifwvenuezz.com/"
   },
   {
-    title: "Travel Trade Service",
-    category: "Webfolio",
-    image: "assets/images/TTS.jpg",
-    link: "https://www.traveltradeservice.com/"
+    title: "What Are Tocotrienols? Vitamin E Forms Explained",
+    category: "Video & Scripts",
+    image: "assets/images/youtube-A8NWsfSNMHo.jpg",
+    link: "https://www.youtube.com/watch?v=A8NWsfSNMHo&pp=ygUQd2VsbG5lc3MgZXh0cmFjdA%3D%3D"
   },
   {
-    title: "Mother. Leader. Healer | Terresa's Story of Strength",
-    category: "Youtube Scripts",
-    image: "assets/images/Y1.jpg",
-    link: "https://www.youtube.com/watch?v=tdDBt_F1kfA"
+    title: "How to Make H2 Water",
+    category: "Video & Scripts",
+    image: "assets/images/youtube-ABGSqw-WD5w.jpg",
+    link: "https://www.youtube.com/shorts/ABGSqw-WD5w"
+  },
+  {
+    title: "The Right Way to Take Vitamin E Tocotrienols",
+    category: "Video & Scripts",
+    image: "assets/images/youtube-D9PEY7XDFKA.jpg",
+    link: "https://www.youtube.com/shorts/D9PEY7XDFKA"
+  },
+  {
+    title: "Vitamin C vs Astaxanthin: Which Is Best for Skin Glow?",
+    category: "Video & Scripts",
+    image: "assets/images/youtube-QHkHGVvAluw.jpg",
+    link: "https://www.youtube.com/shorts/QHkHGVvAluw"
   },
   {
     title: "Rooted in Resilience | How Guelda Built a Community",
-    category: "Youtube Scripts",
+    category: "Video & Scripts",
     image: "assets/images/Y2.jpg",
     link: "https://www.youtube.com/watch?v=Sc-kbY3R0qc"
   },
   {
     title: "7 Things Taylor Swift Does to Prep",
-    category: "Youtube Scripts",
+    category: "Video & Scripts",
     image: "assets/images/Y3.jpg",
     link: "https://www.youtube.com/watch?v=MwGpYHaYsqk"
   },
   {
     title: "BEST and WORST - Kardashian Jenner Parenting Styles",
-    category: "Youtube Scripts",
+    category: "Video & Scripts",
     image: "assets/images/Y4.jpg",
     link: "https://www.youtube.com/watch?v=n0hoQTsckIs"
   },
   {
-    title: "Justin and Selena Drama Continues",
-    category: "Youtube Scripts",
-    image: "assets/images/Y5.jpg",
-    link: "https://www.youtube.com/watch?v=pq_UXWAS1cg"
+    title: "How Long Do Supplements Take to Work?",
+    category: "Social Media",
+    image: "assets/images/instagram-DcuYi6nE7oA.jpg",
+    link: "https://www.instagram.com/p/DcuYi6nE7oA/"
   },
   {
-    title: "Hormone Foods",
-    category: "Top Socials",
-    image: "assets/images/T1.jpg",
-    link: "https://ca.pinterest.com/pin/1022598659148323984/"
+    title: "Foundation for Your Gut",
+    category: "Social Media",
+    image: "assets/images/instagram-DcbcQ1DE7Xk.jpg",
+    link: "https://www.instagram.com/p/DcbcQ1DE7Xk/"
   },
   {
-    title: "Healthy Pregnancy Diet",
-    category: "Top Socials",
-    image: "assets/images/T2.jpg",
-    link: "https://ca.pinterest.com/pin/1022598659148894246/"
+    title: "If Colostrum Had a Personality",
+    category: "Social Media",
+    image: "assets/images/instagram-Db8lvVLk-08.jpg",
+    link: "https://www.instagram.com/p/Db8lvVLk-08/"
   },
   {
-    title: "Vitamin E Tocotrienol Supplements",
-    category: "Top Socials",
-    image: "assets/images/T3.jpg",
-    link: "https://ca.pinterest.com/pin/1022598659138965273/"
+    title: "Take Your Vitamins Before Coffee",
+    category: "Social Media",
+    image: "assets/images/instagram-DbvidX1k5wt.jpg",
+    link: "https://www.instagram.com/p/DbvidX1k5wt/"
   },
   {
-    title: "Day 1 Anti-Inflammatory Diet",
-    category: "Top Socials",
-    image: "assets/images/T4.jpg",
-    link: "https://ca.pinterest.com/pin/1022598659149017815/"
+    title: "5 Brain-Support Nutrients",
+    category: "Social Media",
+    image: "assets/images/pinterest-1022598659161206911.jpg",
+    link: "https://in.pinterest.com/pin/1022598659161206911/"
   },
   {
-    title: "12 Menopause Myths",
-    category: "Top Socials",
-    image: "assets/images/T5.jpg",
-    link: "https://ca.pinterest.com/pin/1022598659145221358/"
+    title: "Support Your Liver Naturally",
+    category: "Social Media",
+    image: "assets/images/pinterest-1022598659158129401.jpg",
+    link: "https://in.pinterest.com/pin/1022598659158129401/"
   },
   {
-    title: "Hormones & Weight",
-    category: "Top Socials",
-    image: "assets/images/T6.jpg",
-    link: "https://ca.pinterest.com/pin/1022598659148268243/"
+    title: "Foods to Eat with Heart Failure",
+    category: "Social Media",
+    image: "assets/images/pinterest-1022598659158235494.jpg",
+    link: "https://in.pinterest.com/pin/1022598659158235494/"
   },
   {
-    title: "Author Profile @ Wellness Extract",
-    category: "Projects",
+    title: "Anti-Inflammatory Breakfast Ideas",
+    category: "Social Media",
+    image: "assets/images/pinterest-1022598659157522142.jpg",
+    link: "https://in.pinterest.com/pin/1022598659157522142/"
+  },
+  {
+    title: "Natural Detox Support with Zeolite",
+    category: "Social Media",
+    image: "assets/images/pinterest-1022598659157533577.jpg",
+    link: "https://in.pinterest.com/pin/1022598659157533577/"
+  },
+  {
+    title: "Instagram Strategy & Content Management",
+    category: "Campaigns & Projects",
+    image: "assets/images/wellnessextract_logo.jpg",
+    link: "https://www.instagram.com/wellnessextract/"
+  },
+  {
+    title: "Wellness Content & Author Presence, Wellness Extract",
+    category: "Campaigns & Projects",
     image: "assets/images/P1.jpg",
     link: "https://wellnessextract.com/pages/pragya-soni"
   },
   {
-    title: "Technical Blogs @ Analytics Steps",
-    category: "Projects",
+    title: "Technical Content Portfolio, Analytics Steps",
+    category: "Campaigns & Projects",
     image: "assets/images/P2.jpg",
     link: "https://www.analyticssteps.com/author/pragya-soni"
   },
   {
-    title: "Pinterest Official Channel Growth",
-    category: "Projects",
+    title: "Pinterest Content & Channel Management",
+    category: "Campaigns & Projects",
     image: "assets/images/P3.jpg",
     link: "https://ca.pinterest.com/wellnessextract/"
+  },
+  {
+    title: "Amazon Content & Influencer Video Coordination",
+    category: "Campaigns & Projects",
+    image: "assets/images/wellnessextract_logo.jpg",
+    link: "https://www.amazon.com/stores/page/E47A1407-ED70-412E-A691-A99DBF17D68B/"
   }
 ];
 
 export const blogs = [
   {
-    title: "How Long Until You Feel the Effects of Horny Goat Weed?",
-    publisher: "Wellness Extract",
-    image: "assets/images/B1.png",
-    link: "https://wellnessextract.com/blogs/wellness/how-fast-horny-goat-weed-work"
-  },
-  {
-    title: "5 Health Benefits of Roasted Seeds With Cranberries",
-    publisher: "Somfood",
-    image: "assets/images/B2.png",
-    link: "https://somfood.in/5-health-benefits-of-roasted-seeds-with-cranberries/"
-  },
-  {
-    title: "Is Hydrogen Water Safe for Kidneys? The Science Behind",
-    publisher: "Wellness Extract",
-    image: "assets/images/B3.png",
-    link: "https://wellnessextract.com/blogs/wellness/is-hydrogen-water-safe-for-kidneys"
-  },
-  {
-    title: "21-Day Anti-Inflammatory Diet Plan (with Free PDF)",
+    title: "21-Day Anti-Inflammatory Diet Plan",
     publisher: "Wellness Extract",
     image: "assets/images/B4.png",
     link: "https://wellnessextract.com/blogs/wellness/21-day-anti-inflammatory-diet-plan"
   },
   {
-    title: "Email Tenant Migration: Everything You Need to Know",
+    title: "Is Hydrogen Water Safe for Kidneys?",
+    publisher: "Wellness Extract",
+    image: "assets/images/B3.png",
+    link: "https://wellnessextract.com/blogs/wellness/is-hydrogen-water-safe-for-kidneys"
+  },
+  {
+    title: "Email Tenant Migration",
     publisher: "DPC Technology",
     image: "assets/images/B5.png",
     link: "https://www.dpctechnology.com/2024/01/a-comprehensive-guide-to-seamless-email-tenant-migration/"
-  },
-  {
-    title: "The Pros and Cons of Flipping Houses in the US",
-    publisher: "HK Ascensions",
-    image: "assets/images/B6.png",
-    link: "https://www.hkascensions.com/post/the-pros-and-cons-of-flipping-houses-in-the-us"
-  },
-  {
-    title: "10 Warning Signs of Low Potassium You Can't Ignore",
-    publisher: "Wellness Extract",
-    image: "assets/images/B7.png",
-    link: "https://wellnessextract.com/blogs/wellness/what-are-the-10-signs-of-low-potassium-you-should-know"
-  },
-  {
-    title: "Viraasat The Haveli - A Legacy of Royal Taste",
-    publisher: "Venuezz",
-    image: "assets/images/B8.png",
-    link: "https://venuezz.com/viraasat-the-haveli-a-legacy-of-royal-taste/"
   },
   {
     title: "The Basics of Decision Intelligence",
@@ -364,6 +400,24 @@ export const blogs = [
     publisher: "Analytics Steps",
     image: "assets/images/B10.png",
     link: "https://www.analyticssteps.com/blogs/6-use-cases-ai-metaverse"
+  },
+  {
+    title: "Viraasat The Haveli",
+    publisher: "Venuezz",
+    image: "assets/images/B8.png",
+    link: "https://venuezz.com/viraasat-the-haveli-a-legacy-of-royal-taste/"
+  },
+  {
+    title: "The Pros and Cons of Flipping Houses",
+    publisher: "HK Ascensions",
+    image: "assets/images/B6.png",
+    link: "https://www.hkascensions.com/post/the-pros-and-cons-of-flipping-houses-in-the-us"
+  },
+  {
+    title: "Best One Piece Swimsuits for Women Over 30",
+    publisher: "Arun Wear",
+    image: "assets/images/arun-wear-swimsuits-over-30.webp",
+    link: "https://arun-wear.com/blogs/news/best-one-piece-swimsuits-for-women-over-30"
   }
 ];
 

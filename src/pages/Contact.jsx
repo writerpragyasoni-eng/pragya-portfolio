@@ -18,7 +18,7 @@ export default function Contact() {
 
   return (
     <section className="section">
-      <div className="section-label">Get In Touch —</div>
+      <div className="section-label">Let’s Connect</div>
       <h1 className="section-title">
         Contact <span className="highlight">Me</span>
       </h1>

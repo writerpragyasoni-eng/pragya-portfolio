@@ -10,41 +10,41 @@ const iconMap = {
 };
 
 const deliverablesMap = {
-  "content-strategy": [
-    "Target Audience Persona Mapping",
-    "Multi-Channel Editorial Calendar",
-    "Content Gap & Competitor Audit",
-    "Brand Voice & Tone Guidelines"
-  ],
-  "copywriting": [
-    "High-Converting Landing Page Copy",
-    "Email Nurture & Sales Drip Sequences",
-    "Social Media & PPC Ad Copy",
-    "Product Descriptions & Pitch Decks"
-  ],
-  "seo-blogs": [
-    "Keyword Research & Search Intent Strategy",
-    "Comprehensive Long-Form Articles (1500+ words)",
-    "Meta Titles, Descriptions & On-Page SEO",
-    "Internal Linking & Content Structuring"
+  "brand-content": [
+    "Brand Voice & Messaging",
+    "Content Planning",
+    "Website & Product Content",
+    "Packaging & Label Copy"
   ],
   "social-media": [
-    "Pinterest Pin Creation & SEO Optimization",
-    "Quora Lead-Generation Answers",
-    "Engaging Captions & Visual Direction",
-    "Traffic & Conversion Analytics"
+    "Content Pillars & Calendars",
+    "Platform-Specific Planning",
+    "Campaign Execution",
+    "Community & Performance Review"
+  ],
+  "campaigns-creative": [
+    "Campaign Concepts",
+    "Scriptwriting",
+    "Visual & Creative Direction",
+    "Influencer Coordination"
+  ],
+  "seo-performance": [
+    "Keyword & Search Intent Research",
+    "SEO Content Planning",
+    "Google Search Console & GA",
+    "SEMrush & Content Optimisation"
   ]
 };
 
 export default function Services() {
   return (
     <section className="section">
-      <div className="section-label">Expertise —</div>
+      <div className="section-label">Expertise</div>
       <h1 className="section-title">
-        Services I <span className="highlight">Offer</span>
+        What I <span className="highlight">Do</span>
       </h1>
       <p className="section-subtitle">
-        Combining data-backed audience research with compelling storytelling to elevate brand presence and drive real business outcomes.
+        I work across brand content, social media, campaigns, and digital platforms, connecting strategy with hands-on execution.
       </p>
 
       <div className="grid-2" style={{ gap: 24, marginBottom: 48 }}>
@@ -79,7 +79,7 @@ export default function Services() {
 
               <div style={{ marginTop: 'auto', borderTop: '1px solid var(--border)', paddingTop: 16 }}>
                 <div style={{ fontSize: '0.72rem', color: 'var(--accent-light)', textTransform: 'uppercase', fontWeight: 700, letterSpacing: '0.08em', marginBottom: 10 }}>
-                  Key Deliverables
+                  Core Areas
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                   {deliverables.map((item) => (
@@ -103,13 +103,13 @@ export default function Services() {
         padding: '36px 24px'
       }}>
         <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 800, marginBottom: 10 }}>
-          Need Tailored Content for Your Brand?
+          Looking for a Content & Social Strategy Partner?
         </h3>
         <p style={{ color: 'var(--text-muted)', maxWidth: 520, margin: '0 auto 20px', fontSize: '0.94rem' }}>
-          Whether you need a full blog overhaul, viral Pinterest pins, or persuasive copy that converts visitors into customers, let's connect!
+          Whether you’re building a brand, strengthening your social presence, or creating a more consistent content system, I can help take the work from strategy and planning through creative coordination and execution.
         </p>
         <Link to="/contact" className="btn btn-primary">
-          Start a Conversation <ArrowRight size={16} />
+          Let’s Work Together <ArrowRight size={16} />
         </Link>
       </div>
     </section>

@@ -4,12 +4,12 @@ import { blogs } from '../data/portfolioData';
 export default function Blog() {
   return (
     <section className="section">
-      <div className="section-label">Publications —</div>
+      <div className="section-label">SEO & Publications</div>
       <h1 className="section-title">
-        Blog <span className="highlight">Posts</span>
+        Ranked <span className="highlight">Content</span>
       </h1>
       <p className="section-subtitle">
-        In-depth articles covering SEO strategies, digital marketing, wellness guides, technical deep dives, and brand stories.
+        A selection of search-led articles created around keyword intent, audience questions, and on-page SEO.
       </p>
 
       <div className="grid-2" style={{ gap: 24 }}>
