@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { User, Briefcase, FolderGit2, BookOpen, Award, Mail, Globe } from 'lucide-react';
+import { User, Briefcase, FolderGit2, BookOpen, Award, Mail, Globe, Instagram, Youtube } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
 const navItems = [
@@ -67,6 +67,12 @@ export default function Sidebar({ isOpen, onClose }) {
             </a>
             <a href={personalInfo.socials.pinterest} target="_blank" rel="noreferrer" title="Pinterest">
               <Globe size={18} />
+            </a>
+            <a href={personalInfo.socials.instagram} target="_blank" rel="noreferrer" title="Instagram — @wellnessextract" aria-label="Instagram — @wellnessextract">
+              <Instagram size={18} />
+            </a>
+            <a href={personalInfo.socials.youtube} target="_blank" rel="noreferrer" title="YouTube — @wellnessextract" aria-label="YouTube — @wellnessextract">
+              <Youtube size={18} />
             </a>
             <a href={personalInfo.socials.email} title="Email">
               <Mail size={18} />

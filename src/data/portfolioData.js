@@ -16,6 +16,8 @@ export const personalInfo = {
     linkedin: "https://www.linkedin.com/in/writerpragyasoni/",
     email: "mailto:writerpragyasoni@gmail.com",
     pinterest: "https://ca.pinterest.com/wellnessextract/",
+    youtube: "https://www.youtube.com/@wellnessextract",
+    instagram: "https://www.instagram.com/wellnessextract/",
     github: "https://github.com/writerpragyasoni-eng"
   }
 };
