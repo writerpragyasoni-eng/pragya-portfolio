@@ -11,7 +11,7 @@ export const personalInfo = {
   location: "Mohali, Punjab, India",
   birthday: "March 13, 2000",
   status: "Open for Opportunities",
-  avatar: "/assets/images/Mine.jpg",
+  avatar: "assets/images/Mine.jpg",
   socials: {
     linkedin: "https://www.linkedin.com/in/content-strategist-pragya/",
     email: "mailto:writerpragyasoni@gmail.com",
@@ -61,15 +61,15 @@ export const services = [
 ];
 
 export const clients = [
-  { name: "Wellness Extract", logo: "/assets/images/wellnessextract_logo.jpg" },
-  { name: "ITC Hotels", logo: "/assets/images/ITC_hotels.jpg" },
-  { name: "Mankind Pharma", logo: "/assets/images/Manforce.jpg" },
-  { name: "Bummer", logo: "/assets/images/Bummer.jpg" },
-  { name: "Tuscanypro", logo: "/assets/images/Tuscany.png" },
-  { name: "Yumeya Furniture", logo: "/assets/images/Furniture.jpg" },
-  { name: "Yaan Wellness Retreat", logo: "/assets/images/yaan_wellness_retreat_logo.jpg" },
-  { name: "IFW Techno Creations", logo: "/assets/images/ifw_techno_creations_logo.jpg" },
-  { name: "Bharti AXA", logo: "/assets/images/bhart.jpg" }
+  { name: "Wellness Extract", logo: "assets/images/wellnessextract_logo.jpg" },
+  { name: "ITC Hotels", logo: "assets/images/ITC_hotels.jpg" },
+  { name: "Mankind Pharma", logo: "assets/images/Manforce.jpg" },
+  { name: "Bummer", logo: "assets/images/Bummer.jpg" },
+  { name: "Tuscanypro", logo: "assets/images/Tuscany.png" },
+  { name: "Yumeya Furniture", logo: "assets/images/Furniture.jpg" },
+  { name: "Yaan Wellness Retreat", logo: "assets/images/yaan_wellness_retreat_logo.jpg" },
+  { name: "IFW Techno Creations", logo: "assets/images/ifw_techno_creations_logo.jpg" },
+  { name: "Bharti AXA", logo: "assets/images/bhart.jpg" }
 ];
 
 export const experience = [
@@ -167,139 +167,139 @@ export const portfolioItems = [
   {
     title: "Manmatha",
     category: "Webfolio",
-    image: "/assets/images/Manmath.jpg",
+    image: "assets/images/Manmath.jpg",
     link: "https://manmatha.in/"
   },
   {
     title: "Wellness Extract",
     category: "Webfolio",
-    image: "/assets/images/Wellness_website.jpg",
+    image: "assets/images/Wellness_website.jpg",
     link: "https://wellnessextract.com/"
   },
   {
     title: "Somfood",
     category: "Webfolio",
-    image: "/assets/images/Somfood.jpg",
+    image: "assets/images/Somfood.jpg",
     link: "https://somfood.in/"
   },
   {
     title: "Ramada Encore",
     category: "Webfolio",
-    image: "/assets/images/Ramada.jpg",
+    image: "assets/images/Ramada.jpg",
     link: "https://ramadaencoreindore.com/"
   },
   {
     title: "Yumeya Furniture",
     category: "Webfolio",
-    image: "/assets/images/Yumeya.jpg",
+    image: "assets/images/Yumeya.jpg",
     link: "https://www.yumeyafurniture.com/"
   },
   {
     title: "Tuscanypro",
     category: "Webfolio",
-    image: "/assets/images/Tucany.jpg",
+    image: "assets/images/Tucany.jpg",
     link: "https://tuscanypro.com/"
   },
   {
     title: "The Crew Rajasthan",
     category: "Webfolio",
-    image: "/assets/images/Rajisthan.jpg",
+    image: "assets/images/Rajisthan.jpg",
     link: "https://thecrewrajasthan.com/"
   },
   {
     title: "IFW Venuezz",
     category: "Webfolio",
-    image: "/assets/images/IFW.jpg",
+    image: "assets/images/IFW.jpg",
     link: "https://www.ifwvenuezz.com/"
   },
   {
     title: "Travel Trade Service",
     category: "Webfolio",
-    image: "/assets/images/TTS.jpg",
+    image: "assets/images/TTS.jpg",
     link: "https://www.traveltradeservice.com/"
   },
   {
     title: "Mother. Leader. Healer | Terresa's Story of Strength",
     category: "Youtube Scripts",
-    image: "/assets/images/Y1.jpg",
+    image: "assets/images/Y1.jpg",
     link: "https://www.youtube.com/watch?v=tdDBt_F1kfA"
   },
   {
     title: "Rooted in Resilience | How Guelda Built a Community",
     category: "Youtube Scripts",
-    image: "/assets/images/Y2.jpg",
+    image: "assets/images/Y2.jpg",
     link: "https://www.youtube.com/watch?v=Sc-kbY3R0qc"
   },
   {
     title: "7 Things Taylor Swift Does to Prep",
     category: "Youtube Scripts",
-    image: "/assets/images/Y3.jpg",
+    image: "assets/images/Y3.jpg",
     link: "https://www.youtube.com/watch?v=MwGpYHaYsqk"
   },
   {
     title: "BEST and WORST - Kardashian Jenner Parenting Styles",
     category: "Youtube Scripts",
-    image: "/assets/images/Y4.jpg",
+    image: "assets/images/Y4.jpg",
     link: "https://www.youtube.com/watch?v=n0hoQTsckIs"
   },
   {
     title: "Justin and Selena Drama Continues",
     category: "Youtube Scripts",
-    image: "/assets/images/Y5.jpg",
+    image: "assets/images/Y5.jpg",
     link: "https://www.youtube.com/watch?v=pq_UXWAS1cg"
   },
   {
     title: "Hormone Foods",
     category: "Top Socials",
-    image: "/assets/images/T1.jpg",
+    image: "assets/images/T1.jpg",
     link: "https://ca.pinterest.com/pin/1022598659148323984/"
   },
   {
     title: "Healthy Pregnancy Diet",
     category: "Top Socials",
-    image: "/assets/images/T2.jpg",
+    image: "assets/images/T2.jpg",
     link: "https://ca.pinterest.com/pin/1022598659148894246/"
   },
   {
     title: "Vitamin E Tocotrienol Supplements",
     category: "Top Socials",
-    image: "/assets/images/T3.jpg",
+    image: "assets/images/T3.jpg",
     link: "https://ca.pinterest.com/pin/1022598659138965273/"
   },
   {
     title: "Day 1 Anti-Inflammatory Diet",
     category: "Top Socials",
-    image: "/assets/images/T4.jpg",
+    image: "assets/images/T4.jpg",
     link: "https://ca.pinterest.com/pin/1022598659149017815/"
   },
   {
     title: "12 Menopause Myths",
     category: "Top Socials",
-    image: "/assets/images/T5.jpg",
+    image: "assets/images/T5.jpg",
     link: "https://ca.pinterest.com/pin/1022598659145221358/"
   },
   {
     title: "Hormones & Weight",
     category: "Top Socials",
-    image: "/assets/images/T6.jpg",
+    image: "assets/images/T6.jpg",
     link: "https://ca.pinterest.com/pin/1022598659148268243/"
   },
   {
     title: "Author Profile @ Wellness Extract",
     category: "Projects",
-    image: "/assets/images/P1.jpg",
+    image: "assets/images/P1.jpg",
     link: "https://wellnessextract.com/pages/pragya-soni"
   },
   {
     title: "Technical Blogs @ Analytics Steps",
     category: "Projects",
-    image: "/assets/images/P2.jpg",
+    image: "assets/images/P2.jpg",
     link: "https://www.analyticssteps.com/author/pragya-soni"
   },
   {
     title: "Pinterest Official Channel Growth",
     category: "Projects",
-    image: "/assets/images/P3.jpg",
+    image: "assets/images/P3.jpg",
     link: "https://ca.pinterest.com/wellnessextract/"
   }
 ];
@@ -308,61 +308,61 @@ export const blogs = [
   {
     title: "How Long Until You Feel the Effects of Horny Goat Weed?",
     publisher: "Wellness Extract",
-    image: "/assets/images/B1.png",
+    image: "assets/images/B1.png",
     link: "https://wellnessextract.com/blogs/wellness/how-fast-horny-goat-weed-work"
   },
   {
     title: "5 Health Benefits of Roasted Seeds With Cranberries",
     publisher: "Somfood",
-    image: "/assets/images/B2.png",
+    image: "assets/images/B2.png",
     link: "https://somfood.in/5-health-benefits-of-roasted-seeds-with-cranberries/"
   },
   {
     title: "Is Hydrogen Water Safe for Kidneys? The Science Behind",
     publisher: "Wellness Extract",
-    image: "/assets/images/B3.png",
+    image: "assets/images/B3.png",
     link: "https://wellnessextract.com/blogs/wellness/is-hydrogen-water-safe-for-kidneys"
   },
   {
     title: "21-Day Anti-Inflammatory Diet Plan (with Free PDF)",
     publisher: "Wellness Extract",
-    image: "/assets/images/B4.png",
+    image: "assets/images/B4.png",
     link: "https://wellnessextract.com/blogs/wellness/21-day-anti-inflammatory-diet-plan"
   },
   {
     title: "Email Tenant Migration: Everything You Need to Know",
     publisher: "DPC Technology",
-    image: "/assets/images/B5.png",
+    image: "assets/images/B5.png",
     link: "https://www.dpctechnology.com/2024/01/a-comprehensive-guide-to-seamless-email-tenant-migration/"
   },
   {
     title: "The Pros and Cons of Flipping Houses in the US",
     publisher: "HK Ascensions",
-    image: "/assets/images/B6.png",
+    image: "assets/images/B6.png",
     link: "https://www.hkascensions.com/post/the-pros-and-cons-of-flipping-houses-in-the-us"
   },
   {
     title: "10 Warning Signs of Low Potassium You Can't Ignore",
     publisher: "Wellness Extract",
-    image: "/assets/images/B7.png",
+    image: "assets/images/B7.png",
     link: "https://wellnessextract.com/blogs/wellness/what-are-the-10-signs-of-low-potassium-you-should-know"
   },
   {
     title: "Viraasat The Haveli - A Legacy of Royal Taste",
     publisher: "Venuezz",
-    image: "/assets/images/B8.png",
+    image: "assets/images/B8.png",
     link: "https://venuezz.com/viraasat-the-haveli-a-legacy-of-royal-taste/"
   },
   {
     title: "The Basics of Decision Intelligence",
     publisher: "Analytics Steps",
-    image: "/assets/images/B9.png",
+    image: "assets/images/B9.png",
     link: "https://www.analyticssteps.com/blogs/basics-decision-intelligence"
   },
   {
     title: "6 Use Cases of AI in Metaverse",
     publisher: "Analytics Steps",
-    image: "/assets/images/B10.png",
+    image: "assets/images/B10.png",
     link: "https://www.analyticssteps.com/blogs/6-use-cases-ai-metaverse"
   }
 ];
@@ -370,25 +370,25 @@ export const blogs = [
 export const testimonials = [
   {
     name: "Akshay Sharma",
-    avatar: "/assets/images/Photo1.jpg",
+    avatar: "assets/images/Photo1.jpg",
     role: "Senior Marketer & Client",
     text: "I've had the opportunity to work with Pragya, and it was really amazing. She is an excellent professional with skills that are surely going to boost your business. Being a hardworking, dedicated, and helpful individual, she's definitely an amazing team player. Kudos!"
   },
   {
     name: "Chirag Pandey",
-    avatar: "/assets/images/Photo2.jpg",
+    avatar: "assets/images/Photo2.jpg",
     role: "Marketing Manager",
     text: "I highly recommend Pragya as a content writer. She has an exceptional ability to craft compelling and engaging content that resonates with the target audience. Her writing is entertaining yet informative. Always meeting deadlines and going above and beyond."
   },
   {
     name: "Mekhla Bhowmik",
-    avatar: "/assets/images/Photo3.jpg",
+    avatar: "assets/images/Photo3.jpg",
     role: "Digital Content Lead",
     text: "She is a very confident, honest, and learned content writer. I appreciate her attitude in understanding client requirements and delivering her best work every time within deadlines. A true professional to work with."
   },
   {
     name: "Manisha Sinha",
-    avatar: "/assets/images/Manisha-Sinha.png",
+    avatar: "assets/images/Manisha-Sinha.png",
     role: "HR Analyst",
     text: "Pragya is an exceptional content writer with strong research skills and a talent for creating engaging, well-structured content. Her creativity, attention to detail, and reliability consistently stand out. She collaborates seamlessly across teams, brings fresh ideas, and delivers high-quality work on time."
   }
