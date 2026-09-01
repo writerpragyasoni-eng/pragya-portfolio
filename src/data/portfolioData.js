@@ -63,13 +63,13 @@ export const services = [
 export const clients = [
   { name: "Wellness Extract", logo: "/assets/images/wellnessextract_logo.jpg" },
   { name: "ITC Hotels", logo: "/assets/images/ITC_hotels.jpg" },
-  { name: "Manforce", logo: "/assets/images/Manforce.jpg" },
+  { name: "Mankind Pharma", logo: "/assets/images/Manforce.jpg" },
   { name: "Bummer", logo: "/assets/images/Bummer.jpg" },
-  { name: "Tuscany", logo: "/assets/images/Tuscany.png" },
-  { name: "Furniture", logo: "/assets/images/Furniture.jpg" },
-  { name: "Yaan Wellness", logo: "/assets/images/yaan_wellness_retreat_logo.jpg" },
-  { name: "IFW Techno", logo: "/assets/images/ifw_techno_creations_logo.jpg" },
-  { name: "Bhart", logo: "/assets/images/bhart.jpg" }
+  { name: "Tuscanypro", logo: "/assets/images/Tuscany.png" },
+  { name: "Yumeya Furniture", logo: "/assets/images/Furniture.jpg" },
+  { name: "Yaan Wellness Retreat", logo: "/assets/images/yaan_wellness_retreat_logo.jpg" },
+  { name: "IFW Techno Creations", logo: "/assets/images/ifw_techno_creations_logo.jpg" },
+  { name: "Bharti AXA", logo: "/assets/images/bhart.jpg" }
 ];
 
 export const experience = [
@@ -389,7 +389,7 @@ export const testimonials = [
   {
     name: "Manisha Sinha",
     avatar: "/assets/images/Manisha-Sinha.png",
-    role: "Human Resources Analyst, Wellness Extract",
+    role: "HR Analyst",
     text: "Pragya is an exceptional content writer with strong research skills and a talent for creating engaging, well-structured content. Her creativity, attention to detail, and reliability consistently stand out. She collaborates seamlessly across teams, brings fresh ideas, and delivers high-quality work on time."
   }
 ];
