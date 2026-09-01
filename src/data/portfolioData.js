@@ -13,7 +13,7 @@ export const personalInfo = {
   status: "Open for Opportunities",
   avatar: "/assets/images/Mine.jpg",
   socials: {
-    linkedin: "https://www.linkedin.com/in/writerpragyasoni/",
+    linkedin: "https://www.linkedin.com/in/content-strategist-pragya/",
     email: "mailto:writerpragyasoni@gmail.com",
     pinterest: "https://ca.pinterest.com/wellnessextract/",
     youtube: "https://www.youtube.com/@wellnessextract",
