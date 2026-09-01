@@ -2,11 +2,34 @@ import { useState } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { portfolioItems, portfolioCategories } from '../data/portfolioData';
 
+const categoryStyles = {
+  Webfolio: { color: '#ffc436', background: 'rgba(255, 196, 54, 0.12)', border: 'rgba(255, 196, 54, 0.3)' },
+  'Youtube Scripts': { color: '#ff8f3d', background: 'rgba(255, 143, 61, 0.12)', border: 'rgba(255, 143, 61, 0.3)' },
+  'Top Socials': { color: '#e8a849', background: 'rgba(232, 168, 73, 0.12)', border: 'rgba(232, 168, 73, 0.3)' },
+  Projects: { color: '#d9b77a', background: 'rgba(217, 183, 122, 0.12)', border: 'rgba(217, 183, 122, 0.3)' },
+};
+
+function interleavePortfolio(items) {
+  const groups = portfolioCategories
+    .filter((category) => category !== 'All')
+    .map((category) => items.filter((item) => item.category === category));
+  const result = [];
+  const longestGroup = Math.max(...groups.map((group) => group.length));
+
+  for (let index = 0; index < longestGroup; index += 1) {
+    groups.forEach((group) => {
+      if (group[index]) result.push(group[index]);
+    });
+  }
+
+  return result;
+}
+
 export default function Portfolio() {
   const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredItems = activeCategory === "All"
-    ? portfolioItems
+    ? interleavePortfolio(portfolioItems)
     : portfolioItems.filter(item => item.category === activeCategory);
 
   return (
@@ -34,9 +57,12 @@ export default function Portfolio() {
 
       {/* Portfolio Grid */}
       <div className="grid-3" style={{ gap: 20 }}>
-        {filteredItems.map((item, index) => (
+        {filteredItems.map((item) => {
+          const categoryStyle = categoryStyles[item.category];
+
+          return (
           <a
-            key={index}
+            key={`${item.category}-${item.title}`}
             href={item.link}
             target="_blank"
             rel="noopener noreferrer"
@@ -76,7 +102,16 @@ export default function Portfolio() {
 
             <div style={{ padding: '16px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
-                <span className="tag">{item.category}</span>
+                <span
+                  className="tag"
+                  style={{
+                    color: categoryStyle.color,
+                    background: categoryStyle.background,
+                    borderColor: categoryStyle.border,
+                  }}
+                >
+                  {item.category}
+                </span>
               </div>
 
               <h4 style={{
@@ -93,7 +128,8 @@ export default function Portfolio() {
               </h4>
             </div>
           </a>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
