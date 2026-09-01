@@ -385,5 +385,11 @@ export const testimonials = [
     avatar: "/assets/images/Photo3.jpg",
     role: "Digital Content Lead",
     text: "She is a very confident, honest, and learned content writer. I appreciate her attitude in understanding client requirements and delivering her best work every time within deadlines. A true professional to work with."
+  },
+  {
+    name: "Manisha Sinha",
+    avatar: "/assets/images/Manisha-Sinha.png",
+    role: "Human Resources Analyst, Wellness Extract",
+    text: "Pragya is an exceptional content writer with strong research skills and a talent for creating engaging, well-structured content. Her creativity, attention to detail, and reliability consistently stand out. She collaborates seamlessly across teams, brings fresh ideas, and delivers high-quality work on time."
   }
 ];
