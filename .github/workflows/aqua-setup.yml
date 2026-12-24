@@ -1,0 +1,35 @@
+name: Aqua setup
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename aqua file and include it in build
+        run: |
+          git mv aqua-temp/index.html aqua.html
+          cat > vite.config.js <<'EOF'
+          import react from '@vitejs/plugin-react'
+          import { defineConfig } from 'vite'
+          export default defineConfig({
+            plugins: [react()],
+            base: '/pragya-portfolio/',
+            build: {
+              rollupOptions: {
+                input: {
+                  main: 'index.html',
+                  aqua: 'aqua.html'
+                }
+              }
+            }
+          })
+          EOF
+          rm .github/workflows/aqua-setup.yml
+          git config user.name 'writerpragyasoni-eng'
+          git config user.email 'writerpragyasoni@gmail.com'
+          git add -A
+          git commit -m 'Add aqua.html portfolio'
+          git push
