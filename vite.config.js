@@ -7,7 +7,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: 'index.html',
-        aqua: 'aqua.html'
+        v2: 'portfolio-v2.html'
       }
     }
   }
